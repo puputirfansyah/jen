@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategori Produk | KidsJoy</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .category-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .category-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            text-decoration: none;
+            color: var(--text-dark);
+            display: block;
+        }
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .category-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .category-info {
+            padding: 30px;
+            text-align: center;
+        }
+        .category-info h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                </svg>
+                KidsJoy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Semua Produk</a></li>
+                <li><a href="kategori.html" class="active">Kategori</a></li>
+            </ul>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="hero" style="min-height: 40vh; padding: 120px 0 60px; background: linear-gradient(135deg, rgba(78,205,196,0.2) 0%, rgba(255,230,109,0.1) 100%);">
+        <div class="container">
+            <div class="hero-content text-center" style="max-width: 800px; margin: 0 auto;">
+                <h1>Pilih <span>Kategori</span> Favoritmu</h1>
+                <p>Jelajahi berbagai pilihan kategori kado, mainan edukasi, dan tren viral untuk memudahkan pencarian Anda.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section style="padding: 80px 0;">
+        <div class="container">
+            <div class="category-cards">
+                <a href="rekomendasi-kado-anak.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&q=80&w=600" alt="Kado Anak" class="category-img">
+                    <div class="category-info">
+                        <h3>🎁 Rekomendasi Kado Anak</h3>
+                        <p>Ide kado terbaik untuk ulang tahun dan momen spesial.</p>
+                        <span class="btn btn-outline" style="margin-top: 15px; display: inline-block;">Lihat Kategori</span>
+                    </div>
+                </a>
+                
+                <a href="inspirasi-mainan-anak.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&q=80&w=600" alt="Mainan Edukasi" class="category-img">
+                    <div class="category-info">
+                        <h3>🧩 Inspirasi Mainan Edukasi</h3>
+                        <p>Koleksi mainan untuk mendukung tumbuh kembang otak si kecil.</p>
+                        <span class="btn btn-outline" style="margin-top: 15px; display: inline-block;">Lihat Kategori</span>
+                    </div>
+                </a>
+                
+                <a href="produk-viral-anak.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1596461404969-9ce20c718c07?auto=format&fit=crop&q=80&w=600" alt="Produk Viral" class="category-img">
+                    <div class="category-info">
+                        <h3>🔥 Produk Viral Anak</h3>
+                        <p>Tren mainan dan perlengkapan anak paling laris di TikTok.</p>
+                        <span class="btn btn-outline" style="margin-top: 15px; display: inline-block;">Lihat Kategori</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                        Kids<span>Joy</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KidsJoy TikTok Affiliate. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

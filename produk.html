@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semua Produk | KidsJoy</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                </svg>
+                KidsJoy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html" class="active">Semua Produk</a></li>
+                <li><a href="kategori.html">Kategori</a></li>
+            </ul>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="hero" style="min-height: 50vh; padding: 120px 0 60px;">
+        <div class="container">
+            <div class="hero-content text-center" style="max-width: 800px; margin: 0 auto;">
+                <h1>Daftar Produk <span>Affiliate Anak</span></h1>
+                <p>Jelajahi koleksi lengkap kami. Gunakan filter di bawah untuk menemukan kado, mainan edukasi, atau produk viral dengan mudah!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Gallery -->
+    <section class="products" style="padding-top: 50px;">
+        <div class="container">
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="Kado Anak">Kado Anak</button>
+                <button class="filter-btn" data-filter="Mainan Anak">Mainan Anak</button>
+                <button class="filter-btn" data-filter="Viral">Produk Viral</button>
+            </div>
+            
+            <div class="products-grid" id="all-products">
+                <!-- Products loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistik Singkat -->
+    <section class="stats" style="padding: 50px 0;">
+        <div class="container">
+            <div class="stats-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="stat-item">
+                    <h3>150+</h3>
+                    <p>Produk Tersedia</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Update Terbaru</p>
+                </div>
+                <div class="stat-item">
+                    <h3>2K+</h3>
+                    <p>Klik ke TikTok</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                        Kids<span>Joy</span>
+                    </a>
+                    <p>Tempat terbaik untuk menemukan inspirasi kado dan mainan edukatif anak yang aman, seru, dan berkualitas langsung dari TikTok.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Kategori</h4>
+                    <ul class="footer-links">
+                        <li><a href="rekomendasi-kado-anak.html">Kado Anak</a></li>
+                        <li><a href="inspirasi-mainan-anak.html">Mainan Anak</a></li>
+                        <li><a href="produk-viral-anak.html">Produk Viral</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KidsJoy TikTok Affiliate. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

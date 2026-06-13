@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Terbaru | KidsJoy</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Styling Khusus Video List */
+        .video-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .video-item {
+            background: var(--white);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+        .video-item h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        .video-item p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        .video-embed {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+            padding-bottom: 56.25%; /* Aspect ratio 16:9 untuk YouTube */
+            height: 0;
+        }
+        .video-embed iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                </svg>
+                KidsJoy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Semua Produk</a></li>
+                <li><a href="kategori.html">Kategori</a></li>
+                <li><a href="video-terbaru.html" class="active">Video Terbaru</a></li>
+            </ul>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="hero" style="min-height: 40vh; padding: 120px 0 60px; background: linear-gradient(135deg, rgba(78,205,196,0.1) 0%, rgba(248,249,250,1) 100%);">
+        <div class="container">
+            <div class="hero-content text-center" style="max-width: 800px; margin: 0 auto;">
+                <h1><span>Video</span> Terbaru</h1>
+                <p>Tonton ulasan, unboxing, dan rekomendasi mainan edukasi paling seru minggu ini.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video List Section -->
+    <section style="padding: 50px 0 100px; background: var(--background);">
+        <div class="container">
+            <div class="video-list">
+                
+                <!-- Video Item 1 -->
+                <div class="video-item">
+                    <h3>1. Unboxing Robot Anjing Pintar! 🐶</h3>
+                    <p>Lihat serunya bermain dengan robot anjing yang bisa merespon suara dan sentuhan ini. Sangat cocok untuk melatih interaksi anak usia 5-8 tahun. Jangan lewatkan promo di TikTok Shop!</p>
+                    <div class="video-embed">
+                        <!-- Ganti atribut src dengan link embed YouTube/TikTok Anda -->
+                        <iframe src="https://www.youtube.com/embed/gni7k5zGv_I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <!-- Video Item 2 -->
+                <div class="video-item">
+                    <h3>2. Review Mainan Edukasi Susun Balok 🧱</h3>
+                    <p>Melatih sensorik dan motorik halus anak. Balok warna-warni yang aman digunakan karena terbuat dari bahan kayu premium. Tonton keseruannya di sini.</p>
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/lTRiuFIWV54" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <!-- Video Item 3 -->
+                <div class="video-item">
+                    <h3>3. Set Mewarnai 150 Pcs Lengkap! 🎨</h3>
+                    <p>Ini adalah solusi buat anak yang suka corat-coret dinding. Dengan set koper lengkap ini, kreativitas anak makin terasah. Bisa dibawa ke mana-mana!</p>
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/q3Xw9d_zBqA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <!-- Video Item 4 -->
+                <div class="video-item">
+                    <h3>4. Tenda Bermain Kastil Princess 🏰</h3>
+                    <p>Bikin ruangan bermain di rumah terasa seperti di kerajaan! Tenda lipat yang praktis dan sangat disukai anak perempuan. Review lengkapnya ada di bawah.</p>
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/7V2KMB7K52g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <!-- Video Item 5 -->
+                <div class="video-item">
+                    <h3>5. Keyboard Piano Mini Anak 🎹</h3>
+                    <p>Kenalkan musik sejak dini dengan keyboard lucu yang dilengkapi banyak mode suara binatang dan lagu ceria. Saksikan bagaimana anak-anak memainkannya.</p>
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                        Kids<span>Joy</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KidsJoy TikTok Affiliate. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
